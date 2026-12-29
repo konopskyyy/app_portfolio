@@ -1,0 +1,31 @@
+# Java / Gradle
+.gradle/
+build/
+out/
+*.class
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Frontend
+node_modules/
+frontend/dist/
+dist/
+
+# Env & secrets
+.env
+.env.*
+!.env.example
+.keys/
+*.pem
+*.p12
+*.jks
+
+# Storage & logs
+var/
+*.log
+logs/
