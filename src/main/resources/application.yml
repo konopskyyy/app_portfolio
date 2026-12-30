@@ -1,0 +1,9 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: app-portfolio
+  jackson:
+    time-zone: Europe/Warsaw
+    default-property-inclusion: non_null
